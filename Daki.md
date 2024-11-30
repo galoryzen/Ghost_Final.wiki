@@ -1,6 +1,8 @@
 En la siguiente tabla, vamos a realizar el ejercicio de la retrospectiva correspondiente al trabajo de las 8 semanas del curso, siguiente le formato DAKI.
 Para este ejercicio, se realiza una sesión en donde cada integrante aporta una o varias ideas en cada uno de los ítems del cuadro y entre todos intentamos generar una o varias ideas generales que contengan los aportes de cada integrante.
 
+Si bien consideramos que los resultados del equipo son más que aceptables, reconocemos la importancia de una mejora continua de forma tanto individual como grupal, por lo que orientamos el ejercicio a los puntos que nos permitan mejorar la calidad del trabajo y los tiempos de entrega.
+
 | **Drop** |**Add** |
 |----------|----------|
 | Dejar el trabajo para el fin de semana de la entrega, pues esto disminuye el tiempo dispnible para corregir imprevistos. | Plantear una reunión al iniciar una iteración(semana de trabajo) para tener claro el alcance y la responsabilidad de cada integrante. |
