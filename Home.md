@@ -1,5 +1,7 @@
 > Este repositorio contiene la entrega de la semana 8 del curso de pruebas automatizadas.
 
+[Retrospectiva](https://github.com/galoryzen/Ghost_Final/wiki/Daki)
+
 **Integrantes**
 
 1. Isaac Alejandro Blanco Amador i.blancoa@uniandes.edu.co
