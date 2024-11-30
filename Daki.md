@@ -1,1 +1,18 @@
-Daki
+En la siguiente tabla, vamos a realizar el ejercicio de la retrospectiva correspondiente al trabajo de las 8 semanas del curso, siguiente le formato DAKI.
+Para este ejercicio, se realiza una sesión en donde cada integrante aporta una o varias ideas en cada uno de los ítems del cuadro y entre todos intentamos generar una o varias ideas generales que contengan los aportes de cada integrante.
+
+| **Drop** |**Add** |
+|----------|----------|
+| Dejar el trabajo para el fin de semana de la entrega, pues esto disminuye el tiempo dispnible para corregir imprevistos. | Plantear una reunión al iniciar una iteración(semana de trabajo) para tener claro el alcance y la responsabilidad de cada integrante. |
+| No planear de forma individual un horario de trabajo que se ajuste con el horario de los demás integrantes. | Hacer una revisión final para identificar los fallos durante el desarrollo de la iteración. |
+| Ya que cada integrante debe aportar valor al trabajo final del equipo, es importante que cada uno se prepare y estudie el material de la semana para realizar el aporte esperado.  | Tomar un tiempo en equipo para revisar los resultados de la anterior entrega, para revisar estrategias de mejora. |
+
+
+
+| **Keep** | **Improve** |
+|----------|----------|
+| El compromiso y sentido de pertenencia de los integrantes para apoyar en las diferentes actividades.   | Definir las actividades y las fechas de entrega, que permitan tener tiempo para solucionar posibles bloqueos. |
+| El liderazgo de los integrantes para tomar y distribuir tareas según las capacidades.   | Definir criterios del alcance de las actividades, que permitan tener un panorama claro para saber si se cumple con las tareas en su totalidad. |
+
+
+
