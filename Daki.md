@@ -17,4 +17,9 @@ Si bien consideramos que los resultados del equipo son más que aceptables, reco
 | El liderazgo de los integrantes para tomar y distribuir tareas según las capacidades.   | Definir criterios del alcance de las actividades, que permitan tener un panorama claro para saber si se cumple con las tareas en su totalidad. |
 
 
+1. Isaac Alejandro Blanco Amador [i.blancoa@uniandes.edu.co](mailto:i.blancoa@uniandes.edu.co)
+2. Raúl José López Grau [rj.lopezg1@uniandes.edu.co](mailto:rj.lopezg1@uniandes.edu.co)
+3. Neider Fajardo Hurtado [n.fajardo@uniandes.edu.co](mailto:n.fajardo@uniandes.edu.co)
+4. Juan Camilo Mora Garcia [jc.morag12@uniandes.edu.co](mailto:jc.morag12@uniandes.edu.co)
+
 
