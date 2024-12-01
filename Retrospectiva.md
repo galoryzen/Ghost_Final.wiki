@@ -28,17 +28,20 @@ Si bien consideramos que los resultados del equipo son más que aceptables, reco
 ## Playwright
 
 - Gran ergonomía en su configuración y runner se pueden pasar opciones como `--headed` `--workers` `--repeat-each N` y muchas más que permiten dar una visión general de como están las pruebas y concentrase en una en específico. También destacamos la configuración de `playwright.config` permitiendonos configurar proyectos y muchas más opciones.
+- Disponibilidad para reproducir escenarios complejos, como el registro, autenticación o espera de una respuesta lo que permite que prácticamente cualquier escenario funcional (al menos en la aplicación bajo pruebas) pueda reproducirse usando la herramienta.
 - Instalación muy sencilla
 - Excelente code completion
 - Documentación muy buena
-- Debugging y reportes excelentes, screenshots on fail, etc.
+- Debugging y reportes excelentes, screenshots on fail, lo que permite que los resultados de las pruebas puedan integrarse con otras herramientas o artefactos de código para hacer una estrategia más potente, como se pudo evidenciar en la ejecución de VRT y de Data Validation.
+- La herramienta requiere un manejo de errores cuidadoso, puesto que es posible que se produzcan fallos los test (generalmente porque un selector no se encuentra dentro del tiempo de respuesta máximo). Esto implica que es necesario o bien que se supervise la ejecución de pruebas para corregir los errores en la medida que se presenten o bien (lo recomendable) que se estructure la ejecución de pruebas dentro de un contexto que tenga un manejo de errores configurado, para indicarle a la maquina que continúe el proceso en caso de error.
 
 ## ResembleJS
 
 - Sencilla su implementación
 - Readme del proyecto entendible.
 - Herramienta muy contrastada
-- Nos brinda el porcentaje de diferencia de las imagenes. Cosa que no teníamos con pixelmatch y por eso nos tocó migrar.
+- Nos brinda el porcentaje de diferencia de las imágenes. Cosa que no teníamos con pixelmatch y por eso nos tocó migrar.
+- La gran precisión de la herramienta se puede convertir en una desventaja pues hay cambios sutiles que corresponden más a diferencias de estilo (cambios en márgenes, en tamaños de fuente, etc) por lo que lo recomendable es darle un margen de tolerancia a los test que permita admitir este tipo de diferencias dentro de un test exitoso.
 
 ## Github Actions
 
@@ -46,3 +49,4 @@ Si bien consideramos que los resultados del equipo son más que aceptables, reco
 - Mucha documentación
 - Gratis para lo que usamos
 - Feedback loop al momento de hacer cambios al código.
+- Aunque no es un escenario común, se pueden presentar errores en los particulares actions distintos a los que se presentan en las ejecuciones locales de código, por lo que es importante familiarizarse con la herramienta para poder solucionar sus errores si se presentan. 
