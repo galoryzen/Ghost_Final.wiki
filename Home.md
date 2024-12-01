@@ -1,6 +1,6 @@
 > Este repositorio contiene la entrega de la semana 8 del curso de pruebas automatizadas.
 
-[Retrospectiva](https://github.com/galoryzen/Ghost_Final/wiki/Daki)
+[Retrospectiva](https://github.com/galoryzen/Ghost_Final/wiki/Retrospectiva)
 
 **Integrantes**
 
