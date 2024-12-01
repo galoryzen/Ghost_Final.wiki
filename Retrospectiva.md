@@ -49,4 +49,4 @@ Si bien consideramos que los resultados del equipo son más que aceptables, reco
 - Mucha documentación
 - Gratis para lo que usamos
 - Feedback loop al momento de hacer cambios al código.
-- Aunque no es un escenario común, se pueden presentar errores en los particulares actions distintos a los que se presentan en las ejecuciones locales de código, por lo que es importante familiarizarse con la herramienta para poder solucionar sus errores si se presentan. 
+- Aunque no es un escenario común, se pueden presentar errores particulares  en los actions distintos a los que se presentan en las ejecuciones locales de código, por lo que es importante familiarizarse con la herramienta para poder solucionar sus errores si se presentan. 
